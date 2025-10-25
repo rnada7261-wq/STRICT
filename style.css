@@ -1,0 +1,255 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    color: #333;
+    line-height: 1.6;
+}
+.clr{
+    clear: both;
+}
+.logo{
+    padding: 25px;
+    margin: 10px;
+    font-size: 30px;
+    color: black;
+}
+.main-nav{
+    color: black;
+}
+.main-nav li{
+    display: inline ;
+    float: right;
+    padding: 25px;
+}
+.main-nav li a{
+     list-style-type: none;
+    text-decoration: none;
+     display: inline ;
+     color: black;
+} 
+.home{
+     display: inline ;
+    list-style-type: none;
+    text-decoration: none;
+}
+.logo{
+    float: left;
+   padding: 10px 50px;
+}
+
+.logo h5{
+    font-size: 25px;
+    color: white;
+    padding-left: 50%;
+}
+#home{
+    height: 100vh;
+    background-image: url(headerbg.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment:scroll;
+    color: #fff;
+    text-align: center;
+}
+#home .layout{
+    height: 100vh;
+      
+    
+}
+.text{
+    text-align: center;
+    color: white;
+    padding-top: 150px;
+
+    
+}
+.main-nav{
+       text-align: center; 
+}
+.main-nav li{
+    display: inline-block;
+}
+.text h5{
+    text-align: center;
+    font-size: 50px;
+    
+    /* line-height: 55px; */
+}
+.text1 p{
+    text-align: center;
+    padding-top: 20px; 
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+.btn{
+    text-align: center;
+    margin-top: 20px;
+}
+.btn button{
+    padding: 15px 30px;
+    margin:  25px;
+    border-radius: 15px;
+    font-size: 20px;
+      border: white 1px solid; 
+}
+.hr{
+    
+    margin: auto;
+    width: 50%;
+    height: 1px;
+    background-color: rgb(80, 80, 189);
+}
+.About{
+    
+     text-align: center;
+    padding: 60px 0px;
+    margin: auto;
+   background-color: #f7f9fc;
+
+}
+.text-box h2{
+    max-width: 600px;
+    margin: auto;
+}
+.text-box p{
+    line-height: 1.6;
+}
+.Icones{
+    display: inline-block;
+    width: 30%;
+    margin: 10px;
+    vertical-align: top;
+}
+.Icones{
+    text-align: center;
+}
+.Icone{
+    margin-bottom: 30px;
+}
+.Icone img{
+    width: 90px;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+.Icone h3{
+    color: #333;
+}
+.Icone p{
+    color: #555;
+}
+.Gallary-section{
+    text-align: center;
+    padding:60px 20px;
+    margin-top: 60px;
+
+}
+.Gallary-section{
+    background-color: #fff;
+    text-align: center;
+    padding: 80px20px;
+}
+.Gallary-section h2{
+    font-size: 25px;
+    margin: bottom 10%; 
+}
+.Gallary-section p{
+    font-size: 10px;
+    margin-bottom: 40px;
+}
+.Gallary-box{
+    width: 90%;
+    margin: auto;
+}
+.photo{
+    float: left;
+    width: 30%;
+    margin: 1.5%;
+}
+.photo img{
+    width: 100%;
+    border-radius: 10px;
+}
+.Gallary-box::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.Gallary-section{
+    background-color: #f7f9fc;
+}
+.condact {
+  position: relative;
+  background-image: url('images/contactbg.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  overflow: hidden;
+  
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 1;
+}
+.content h2{
+    color: white;
+    text-align: center;
+    font-size: 35px;
+    padding: 30px;
+    
+}
+.content p{
+    color: white;
+    font-size: 30px;
+    text-align: center;
+    
+
+}
+
+.form {
+  position: relative;
+  z-index: 2;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.form {
+  max-width: 500px;
+  margin: 30px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 15px;
+}
+
+.form .btn {
+  border: 2px solid white;
+  background: transparent;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.form .btn:hover {
+  background: #3498db;
+  border-color: #3498db;
+}
+
